@@ -1,0 +1,26 @@
+Title: Ride Cancellation Analysis Playbook
+
+Definition:
+A ride is considered cancelled if the user or captain cancels before completion.
+
+Key Observations:
+- Cancellations are more common for long-distance rides.
+- Price sensitivity varies by city.
+- Karachi historically shows higher cancellation rates.
+
+Known Drivers of Cancellations:
+1. High price relative to distance
+2. Long ETAs during peak hours
+3. Low driver availability
+4. Poor pickup experience
+
+Recommended Actions:
+- Run targeted price experiments for long rides
+- Improve ETA transparency
+- Increase driver incentives during peak hours
+
+Metrics to Monitor:
+- Cancellation rate
+- Average ETA
+- Price per km
+- Driver availability

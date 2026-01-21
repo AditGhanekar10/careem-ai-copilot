@@ -1,0 +1,17 @@
+Title: Past Ride Cancellation Experiments
+
+Experiment 1:
+City: Karachi
+Change: 10% price discount on rides > 12km
+Result: Cancellation rate reduced by 15%
+Impact on revenue: Neutral
+
+Experiment 2:
+City: Riyadh
+Change: Increased ETA transparency
+Result: Cancellation rate reduced by 8%
+
+Lessons Learned:
+- Price experiments are effective in price-sensitive cities
+- Transparency builds trust
+- Experiments should be city-specific
